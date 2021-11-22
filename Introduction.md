@@ -23,6 +23,7 @@ _**Acceptance Criteria **_
 • The CSV file and marked up assignment files are uploaded and then renamed according to convention 2 and then stored in a file on the PC.
 
 _**Constraints**_
+
 • Time, we must meet the deadlines given by the lecturer
 • The program must be implemented in Java
 • 2 design patterns are to be used, not singleton
@@ -30,5 +31,6 @@ _**Constraints**_
 • Test Suites must be used.
 
 _**Assumptions**_
+
 • The group members will do their part efficiently.
 • The test suite will evaluate the program sufficiently.
