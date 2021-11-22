@@ -48,7 +48,7 @@ submissions is produced based on the CSV file student list. The renamed files ar
 
     Actor	                                                                                  System Response
 
-     1.	Use case begins after the user places a CSV file and assignment file into a folder.	  2.Files are located and extracted for their data  
+     1.	Use case begins after the user places a CSV file and assignment file into a folder.	  2. Files are located and extracted for their data  
  
                                                                                                   3. The assignment files are then renamed according to the convention of the CSV file
 
@@ -70,14 +70,15 @@ information for John Doe but his file is missing from the collection of assignme
 
 Typical order of events
 
-Actor Actions	                                                                                System response
+Actor Actions	                                                                                 System response
 
-1.	User puts csv file, and assignment file collection into the filesToRename directory.	2.	Search for file that corresponds to john doe in 
+
+1. User puts csv file, and assignment file collection into the filesToRename directory.	         2. Search for file that corresponds to john doe in 
                                                                                                         the csv
                                                                                                
-                                                                                                3.	Not found
+                                                                                                 3. Not found
                                                                              
-                                                                                                4.	Add john’s name to the list of missing assignment files
+                                                                                                 4. Add john’s name to the list of missing assignment files
 
 •	Alternate course of action for 3
 - the file is found 
