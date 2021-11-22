@@ -70,15 +70,15 @@ information for John Doe but his file is missing from the collection of assignme
 
 Typical order of events
 
-Actor Actions	                                                                                 System response
+     Actor Actions	                                                                                 System response
 
 
-1. User puts csv file, and assignment file collection into the filesToRename directory.	         2. Search for file that corresponds to john doe in 
-                                                                                                        the csv
+    1. User puts csv file, and assignment file collection into the filesToRename directory.	         2. Search for file that corresponds to john doe 
+                                                                                                            in the csv
                                                                                                
-                                                                                                 3. Not found
+                                                                                                         3. Not found
                                                                              
-                                                                                                 4. Add john’s name to the list of missing assignment files
+                                                                                                         4. Add john’s name to the list of missing assignment files
 
 •	Alternate course of action for 3
 - the file is found 
