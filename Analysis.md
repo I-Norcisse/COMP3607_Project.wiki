@@ -61,5 +61,31 @@ submissions is produced based on the CSV file student list. The renamed files ar
                                                                                                   5. The renamed files are then placed into a nested folder. 
 
 
+## High Level Use case:
+
+Use Case: Manage a student whose file is missing. John Doe
+
+Actors: User
+
+Type: Secondary	
+
+Description: The user adds collection of files to rename and csv file of student information to the filesToRename directory. The csv file contains 
+
+information for John Doe but his file is missing from the collection of assignment files, therefore, his name is added to the list of missing files.
+
+Typical order of events
+
+Actor Actions	                                                                                System response
+
+1.	User puts csv file, and assignment file collection into the filesToRename directory.	2.	Search for file that corresponds to john doe in the csv
+                                                                                                3.	Not found
+                                                                             
+                                                                                                4.	Add john’s name to the list of missing assignment files
+
+•	Alternate course of action for 3
+- the file is found 
+
+•	Alternate course of action for 4
+- the file is renamed according to the naming convention and copied into a new directory called renamedFiles.
 
 Target students:
