@@ -68,6 +68,16 @@ Type: Secondary
 Description: The user adds collection of files to rename and csv file of student information to the filesToRename directory. The csv file contains 
 information for John Doe but his file is missing from the collection of assignment files, therefore, his name is added to the list of missing files.
 
+## Expanded Use Case: 
+Use Case: Manage a student whose file is missing. John Doe
+
+Actors: User
+
+Type: Secondary	
+
+Description: The user adds collection of files to rename and csv file of student information to the filesToRename directory. The csv file contains 
+information for John Doe but his file is missing from the collection of assignment files, therefore, his name is added to the list of missing files.
+
 Typical order of events
 
      Actor Actions	                                                                                 System response
