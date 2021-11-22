@@ -13,6 +13,7 @@ Objective/ Project Statement
   the files are renamed and placed in a nested folder within fileToRename folder called renamedFiles
 
 _**Final Deliverables  **_
+
 • A program that can cover all the specifications 
 • GitHub link with all the documentation
 • Test suites used
@@ -20,6 +21,7 @@ _**Final Deliverables  **_
 • renamedFiles
 
 _**Acceptance Criteria **_
+
 • The CSV file and marked up assignment files are uploaded and then renamed according to convention 2 and then stored in a file on the PC.
 
 _**Constraints**_
