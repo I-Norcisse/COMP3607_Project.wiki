@@ -1,5 +1,6 @@
-How to run: 
 Setup requirements:
+
+How to run:
 
 1. Acquire the CSV file 
 2. Get the assignment files
