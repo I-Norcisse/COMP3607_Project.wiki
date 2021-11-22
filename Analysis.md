@@ -54,11 +54,11 @@ submissions is produced based on the CSV file student list. The renamed files ar
 
      1.	Use case begins after the user places a CSV file and assignment file into a folder.	  2.Files are located and extracted for their data  
  
-     3.	The assignment files are then renamed according to the convention of the CSV file
+                                                                                                  3. The assignment files are then renamed according to the convention of the CSV file
 
-     4.	A list of missing submissions is produced based on the CSV file student list
+                                                                                                  4. A list of missing submissions is produced based on the CSV file student list
 
-     5.	The renamed files are then placed into a nested folder. 
+                                                                                                  5. The renamed files are then placed into a nested folder. 
 
 
 
