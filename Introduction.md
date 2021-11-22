@@ -12,7 +12,7 @@ Objective/ Project Statement
 • The CSV file and marked up assignment files are to be uploaded from a file on the PC from a folder called filesToRename and execute the main so that 
   the files are renamed and placed in a nested folder within fileToRename folder called renamedFiles
 
-_**Final Deliverables  **_
+_**Final Deliverables**_
 
 • A program that can cover all the specifications 
 • GitHub link with all the documentation
@@ -20,7 +20,7 @@ _**Final Deliverables  **_
 • Data used (filesToRename)
 • renamedFiles
 
-_**Acceptance Criteria **_
+_**Acceptance Criteria**_
 
 • The CSV file and marked up assignment files are uploaded and then renamed according to convention 2 and then stored in a file on the PC.
 
