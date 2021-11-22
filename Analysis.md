@@ -72,7 +72,9 @@ Typical order of events
 
 Actor Actions	                                                                                System response
 
-1.	User puts csv file, and assignment file collection into the filesToRename directory.	2.	Search for file that corresponds to john doe in the csv
+1.	User puts csv file, and assignment file collection into the filesToRename directory.	2.	Search for file that corresponds to john doe in 
+                                                                                                        the csv
+                                                                                               
                                                                                                 3.	Not found
                                                                              
                                                                                                 4.	Add john’s name to the list of missing assignment files
