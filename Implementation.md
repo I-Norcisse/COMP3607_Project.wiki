@@ -1,2 +1,8 @@
 How to run: 
 Setup requirements:
+
+1. Acquire the CSV file 
+2. Get the assignment files
+3. Place in  folder from 
+4. Run FileFixer.java
+5. A list of student submissions was produced so acquire this and enter in same directory.
