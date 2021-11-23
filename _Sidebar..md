@@ -5,4 +5,4 @@
 * [Analysis](https://github.com/I-Norcisse/COMP3607_Project/wiki/Analysis)
 * [Design](https://github.com/I-Norcisse/COMP3607_Project/wiki/Design)
 * [Implementation](https://github.com/I-Norcisse/COMP3607_Project/wiki/Implementation)
-* [Testing and Evaluation](https://github.com/I-Norcisse/COMP3607_Project/wiki/Testing-and-Evaluation)
+* [Demo Video](https://github.com/I-Norcisse/COMP3607_Project/wiki/Demo-Video)
