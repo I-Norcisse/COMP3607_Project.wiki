@@ -1,7 +1,7 @@
 _**Team Members:**_
 1. Anwaar Samai
 2. Xern Mottley
-3. Isaac Norcisse
+3. Isaiah Norcisse
 
 
 _**Project scope:**_
