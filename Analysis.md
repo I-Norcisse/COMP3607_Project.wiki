@@ -111,7 +111,7 @@ Actors: User
 Type: Secondary	
 
 Description: The user adds a collection of files that are already named according to the proper naming convention and CSV file of student information to the filesToRename directory. The CSV file contains 
-information for Jane John but her file is already named, therefore, the files will only be moved to the renamedFile folder and not renamed.
+information for Jane John but her file is already named, therefore, the files will only be moved to the renamedFiles folder and not renamed.
 
 
 Typical order of events
@@ -125,7 +125,11 @@ Typical order of events
                                                                                                          3. Found
                                                                              
                                                                                                          4. Filename is checked
-5. Since the file already is named according to the proper convention, the file is just moved to the renameFile folder.
+ 5. Since the file already is named according to the proper convention, the file is just moved to the renameFiles folder.
+
+***
+
+
 
 
 # Target students:
