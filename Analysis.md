@@ -125,7 +125,10 @@ Typical order of events
                                                                                                          3. Found
                                                                              
                                                                                                          4. Filename is checked
+
+
  5. Since the file already is named according to the proper convention, the file is just moved to the renameFiles folder.
+
 
 ***
 
