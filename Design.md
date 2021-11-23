@@ -40,16 +40,21 @@ The template design pattern was utilized in the code as shown in the class diagr
 
 There are two classes that extends the FileSearch class, these are the CSV and AssignmentFile classes. These classes both inherited the extract method from the FileSearch class.
 
-![](https://github.com/I-Norcisse/COMP3607_Project/blob/main/Project%20Docs/pic10.png)
 
 ### CSV
 
-![](https://github.com/I-Norcisse/COMP3607_Project/blob/main/Project%20Docs/pic11.png)
+![](https://github.com/I-Norcisse/COMP3607_Project/blob/main/Project%20Docs/pic10.png)
 
 ### AssignmentFile
 
+![](https://github.com/I-Norcisse/COMP3607_Project/blob/main/Project%20Docs/pic11.png)
+
+The client is the ProjectFile class.
+
 ![](https://github.com/I-Norcisse/COMP3607_Project/blob/main/Project%20Docs/pic12.png)
 
+
+Template was used because both the CSV and AssignmentFile classes contained methods that are almost identical but slightly different. Template is a simple pattern to implement, which is an advantage, another advantage of using this pattern is that the code is open for extension, in essence we can extend the code to be able to implement the extract method for a variety of file types, but it is closed for modification.
 
 # Conformance to SOLID: 
 
