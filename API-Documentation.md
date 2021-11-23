@@ -1,2 +1,2 @@
 # Java Doc Link:
-[https://github.com/I-Norcisse/COMP3607_Project/blob/main/Project%20Docs/apidocs-20211123T022016Z-001/index-all.html](https://github.com/I-Norcisse/COMP3607_Project/blob/main/Project%20Docs/apidocs-20211123T022016Z-001/index-all.html)
+[Javadoc](https://github.com/I-Norcisse/COMP3607_Project/tree/main/target/site/apidocs)
