@@ -97,3 +97,9 @@ Typical order of events
 - the file is renamed according to the naming convention and copied into a new directory called renamedFiles.
 
 Target students:
+
+•Student whose name is present in the CSV file, but their submission file is missing.
+
+•Student whose name is present in the CSV file, but their submission file name already fits the naming convention.
+
+•Student whose name is present in the CSV file, but their submission file has to be renamed.
