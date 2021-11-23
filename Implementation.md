@@ -1,5 +1,8 @@
 Setup requirements:
 
+1. myElearning CSV File Format.
+2. One or more student assignment file. 
+
 How to run:
 
 1. Acquire the CSV file 
