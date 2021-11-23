@@ -58,5 +58,8 @@ Template was used because both the CSV and AssignmentFile classes contained meth
 
 # Conformance to SOLID: 
 
+Single responsibility principle states that a class should have one reason to change, meaning a class should have one job. When refactoring the code from the original version this principle was considered leading to all the classes only having one responsibility as far as possible.
+Open and close principle states that entities should be open for extension but closed for modification, this principle can be seen where the strategy and template design patterns were implemented.
+
 # Class Diagram:
 ![](https://github.com/I-Norcisse/COMP3607_Project/blob/main/Project%20Docs/Class%20Diagram4.jpg)
