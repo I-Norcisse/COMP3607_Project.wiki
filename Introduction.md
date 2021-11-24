@@ -7,6 +7,7 @@ _**Team Members:**_
 _**Project scope:**_
 
 Objective/ Project Statement
+
 • Accept CSV file and a collection of marked up assignment files according to convention 1
 • Rename files according to convention 2 and place it in its own collection, that would be accepted by myelearning for upload
 • The CSV file and marked up assignment files are to be uploaded from a file on the PC from a folder called filesToRename and execute the main so that 
