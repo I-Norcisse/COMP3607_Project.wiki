@@ -1,1 +1,1 @@
-# Demo Video link: [Demo Video:](https://www.youtube.com/watch?v=UayhW3aCOjY)
+# Demo Video link: [Demo Video](https://www.youtube.com/watch?v=UayhW3aCOjY)
