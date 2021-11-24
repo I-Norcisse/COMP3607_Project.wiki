@@ -25,7 +25,7 @@ Actors: User
 
 Type: Primary
 
-Description: The use case begins once the user takes a CSV file and a collection of assignments files and place into a particular folder. The files are then located and extracted for the relevant data. The assignment files are then renamed according to the convention of the CSV file and a list of missing submissions is produced based on the CSV file student list. The renamed files are then placed into a nested folder. 
+Description: The use case begins once the user takes a CSV file and a collection of assignments files and places them into a particular folder. The files are then located and extracted for the relevant data. The assignment files are then renamed according to convention 2. The renamed files are then placed into a nested folder. 
 
 
 ## Expanded Use Case: 
