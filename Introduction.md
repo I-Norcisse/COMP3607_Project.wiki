@@ -8,10 +8,8 @@ _**Project scope:**_
 
 Objective/ Project Statement
 
-• Accept CSV file and a collection of marked up assignment files according to convention 1
-• Rename files according to convention 2 and place it in its own collection, that would be accepted by myelearning for upload
-• The CSV file and marked up assignment files are to be uploaded from a file on the PC from a folder called filesToRename and execute the main so that 
-  the files are renamed and placed in a nested folder within fileToRename folder called renamedFiles
+• Accept a CSV file and a collection of marked-up assignment files that has a variety of names that can be matched to the students in the CSV file.
+• Rename files according to convention 2, which was specified and place them in the renamedFiles directory, that would be accepted by myelearning for upload.
 
 _**Final Deliverables**_
 
@@ -23,7 +21,7 @@ _**Final Deliverables**_
 
 _**Acceptance Criteria**_
 
-• The CSV file and marked up assignment files are uploaded and then renamed according to convention 2 and then stored in a file on the PC.
+• The CSV file and marked-up assignment files are uploaded and then renamed according to convention 2 and then stored in a file on the PC.
 
 _**Constraints**_
 
